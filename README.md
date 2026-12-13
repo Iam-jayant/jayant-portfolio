@@ -1,57 +1,62 @@
-# Jayant Kurekar - Portfolio v2
+# Jayant Kurekar - Portfolio
 
-Welcome to the source code for my personal portfolio website, built to showcase my projects, skills, and achievements as a Full-Stack Software Engineer building across Backend, AI, and Web3.
+Source code for my portfolio: AI and software engineering work, plus Web3.
 
-## 🚀 Live Demo
+**Live:** [jayantt.vercel.app](https://jayantt.vercel.app/)
 
-[Visit my portfolio](https://jayant-portfolio.vercel.app/) *(Note: replace with your actual deployed URL)*
+## Sections
 
-## 🛠️ Tech Stack
+Each section has its own link.
 
-- **Framework:** React 19 + Vite
-- **Styling:** Custom CSS (Vanilla)
-- **Icons:** [lucide-react](https://lucide.dev/)
-- **Components:** GitHub Calendar for contribution graphs
-- **Tooling:** ESLint
+| Link | What's there |
+| --- | --- |
+| `/#work` | Experience, skills, featured projects and GitHub contributions |
+| `/#projects` | More projects |
+| `/#opensource` | Repositories I contribute to |
+| `/#wins` | Hackathons |
+| `/#about` | About me |
 
-## ✨ Features
+## Tech Stack
 
-- **Modern & Responsive UI:** Designed with a sleek, minimalist aesthetic using a bento-box layout.
-- **Projects Showcase:** Highlights key projects like InfrGate, Walnut, ProofOS, Bliss, and Untouched.
-- **Achievements & Hackathons:** Details on 15+ hackathons and grants won (Fhenix, Aleo, ETHMumbai, etc.).
-- **Interactive Elements:** Smooth tab navigation and a built-in "Buy me a Coffee" payment modal supporting Crypto and UPI.
-- **Live GitHub Stats:** Real-time GitHub contribution graph integration.
+- React 19 and Vite
+- Plain CSS with a neo-brutalist theme
+- [lucide-react](https://lucide.dev/) icons
+- [react-github-calendar](https://github.com/grubersjoe/react-github-calendar) for the contribution graph
+- ESLint
 
-## 💻 Getting Started
+## Running Locally
 
-To run this project locally, follow these steps:
+Needs Node.js 18 or later.
 
-### Prerequisites
+```bash
+git clone https://github.com/Iam-jayant/jayant-portfolio.git
+cd jayant-portfolio
+npm install
+npm run dev
+```
 
-- Node.js (v18+ recommended)
+Then open `http://localhost:5173`.
 
-### Installation
+| Command | What it does |
+| --- | --- |
+| `npm run build` | Builds for production into `dist/` |
+| `npm run preview` | Serves the production build |
+| `npm run lint` | Runs ESLint |
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/Iam-jayant/jayant-portfolio.git
-   cd jayant-portfolio
-   ```
+## Updating Content
 
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
+| To change | Edit |
+| --- | --- |
+| Experience, projects, skills, hackathons, open source | `src/data.js` |
+| About text and page layout | `src/App.jsx` |
+| Styling | `src/App.css` |
+| Page title and social preview | `index.html` |
+| Resume | Replace the PDF in `public/` and update `resume` in `src/data.js` |
 
-3. Start the development server:
-   ```bash
-   npm run dev
-   ```
+The open source list is maintained by hand, so update it as contributions change.
 
-4. Open your browser and navigate to `http://localhost:5173` (or the port provided in your terminal).
-
-## 🤝 Let's Connect
+## Connect
 
 - [GitHub](https://github.com/Iam-jayant)
 - [LinkedIn](https://linkedin.com/in/jayant-kurekar)
-- [Twitter/X](https://x.com/0xjayantxyz)
+- [X](https://x.com/0xjayantxyz)
