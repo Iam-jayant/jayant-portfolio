@@ -13,7 +13,7 @@ export const profile = {
 }
 
 export const highlights = [
-  { value: '$5,000+', label: 'from hackathons and grants' },
+  { value: '$6,800', label: 'in grants' },
   { value: '8 wins', label: 'across 15+ hackathons' },
   { value: '2 grants', label: 'Fhenix and Aleo' },
 ]
